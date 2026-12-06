@@ -1,0 +1,1020 @@
+[
+ {
+  "archivo": "boletin_01_curva.png",
+  "descripcion": "Grafica de lineas con los casos semanales de Dengue, SARS-CoV-2 en Caldas entre el 6 de enero de 2025 y el 9 de febrero de 2025. Dengue: 2 casos en el período; SARS-CoV-2: 2 casos en el período.",
+  "etiquetas": [
+   "curva epidemica",
+   "boletin",
+   "dengue",
+   "covid-19"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 2 a 6 de 2025"
+ },
+ {
+  "archivo": "boletin_01_mapa.png",
+  "descripcion": "Mapa esquematico de Caldas con circulos proporcionales al número de casos de Dengue por municipio entre el 6 de enero de 2025 y el 9 de febrero de 2025. Municipios con más casos: La Dorada (1), Victoria (1).",
+  "etiquetas": [
+   "mapa de casos",
+   "boletin",
+   "dengue"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 2 a 6 de 2025"
+ },
+ {
+  "archivo": "boletin_02_curva.png",
+  "descripcion": "Grafica de lineas con los casos semanales de Dengue, SARS-CoV-2, Sarampión en Caldas entre el 10 de febrero de 2025 y el 16 de marzo de 2025. Dengue: 6 casos en el período; SARS-CoV-2: 6 casos en el período; Sarampión: 4 casos en el período.",
+  "etiquetas": [
+   "curva epidemica",
+   "boletin",
+   "dengue",
+   "covid-19",
+   "sarampion"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 7 a 11 de 2025"
+ },
+ {
+  "archivo": "boletin_02_mapa.png",
+  "descripcion": "Mapa esquematico de Caldas con circulos proporcionales al número de casos de Dengue por municipio entre el 10 de febrero de 2025 y el 16 de marzo de 2025. Municipios con más casos: Victoria (3), La Dorada (2), Chinchiná (1).",
+  "etiquetas": [
+   "mapa de casos",
+   "boletin",
+   "dengue"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 7 a 11 de 2025"
+ },
+ {
+  "archivo": "boletin_03_curva.png",
+  "descripcion": "Grafica de lineas con los casos semanales de Sarampión, Influenza A, Dengue en Caldas entre el 17 de marzo de 2025 y el 20 de abril de 2025. Sarampión: 70 casos en el período; Influenza A: 31 casos en el período; Dengue: 11 casos en el período.",
+  "etiquetas": [
+   "curva epidemica",
+   "boletin",
+   "sarampion",
+   "influenza",
+   "dengue"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 12 a 16 de 2025"
+ },
+ {
+  "archivo": "boletin_03_mapa.png",
+  "descripcion": "Mapa esquematico de Caldas con circulos proporcionales al número de casos de Sarampión por municipio entre el 17 de marzo de 2025 y el 20 de abril de 2025. Municipios con más casos: Manizales (49), Villamaría (21).",
+  "etiquetas": [
+   "mapa de casos",
+   "boletin",
+   "sarampion"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 12 a 16 de 2025"
+ },
+ {
+  "archivo": "boletin_04_curva.png",
+  "descripcion": "Grafica de lineas con los casos semanales de Influenza A, Sarampión, Dengue en Caldas entre el 21 de abril de 2025 y el 25 de mayo de 2025. Influenza A: 160 casos en el período; Sarampión: 31 casos en el período; Dengue: 21 casos en el período.",
+  "etiquetas": [
+   "curva epidemica",
+   "boletin",
+   "influenza",
+   "sarampion",
+   "dengue"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 17 a 21 de 2025"
+ },
+ {
+  "archivo": "boletin_04_mapa.png",
+  "descripcion": "Mapa esquematico de Caldas con circulos proporcionales al número de casos de Influenza A por municipio entre el 21 de abril de 2025 y el 25 de mayo de 2025. Municipios con más casos: Manizales (42), Neira (42), Chinchiná (39).",
+  "etiquetas": [
+   "mapa de casos",
+   "boletin",
+   "influenza"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 17 a 21 de 2025"
+ },
+ {
+  "archivo": "boletin_05_curva.png",
+  "descripcion": "Grafica de lineas con los casos semanales de Influenza A, Dengue, Chikungunya en Caldas entre el 26 de mayo de 2025 y el 29 de junio de 2025. Influenza A: 29 casos en el período; Dengue: 24 casos en el período; Chikungunya: 19 casos en el período.",
+  "etiquetas": [
+   "curva epidemica",
+   "boletin",
+   "influenza",
+   "dengue",
+   "chikungunya"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 22 a 26 de 2025"
+ },
+ {
+  "archivo": "boletin_05_mapa.png",
+  "descripcion": "Mapa esquematico de Caldas con circulos proporcionales al número de casos de Influenza A por municipio entre el 26 de mayo de 2025 y el 29 de junio de 2025. Municipios con más casos: Villamaría (9), Neira (7), Chinchiná (7).",
+  "etiquetas": [
+   "mapa de casos",
+   "boletin",
+   "influenza"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 22 a 26 de 2025"
+ },
+ {
+  "archivo": "boletin_06_curva.png",
+  "descripcion": "Grafica de lineas con los casos semanales de Dengue, Chikungunya, SARS-CoV-2 en Caldas entre el 30 de junio de 2025 y el 3 de agosto de 2025. Dengue: 29 casos en el período; Chikungunya: 24 casos en el período; SARS-CoV-2: 18 casos en el período.",
+  "etiquetas": [
+   "curva epidemica",
+   "boletin",
+   "dengue",
+   "chikungunya",
+   "covid-19"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 27 a 31 de 2025"
+ },
+ {
+  "archivo": "boletin_06_mapa.png",
+  "descripcion": "Mapa esquematico de Caldas con circulos proporcionales al número de casos de Dengue por municipio entre el 30 de junio de 2025 y el 3 de agosto de 2025. Municipios con más casos: Chinchiná (12), La Dorada (11), Victoria (6).",
+  "etiquetas": [
+   "mapa de casos",
+   "boletin",
+   "dengue"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 27 a 31 de 2025"
+ },
+ {
+  "archivo": "boletin_07_curva.png",
+  "descripcion": "Grafica de lineas con los casos semanales de SARS-CoV-2, Dengue, Hepatitis A en Caldas entre el 4 de agosto de 2025 y el 7 de septiembre de 2025. SARS-CoV-2: 20 casos en el período; Dengue: 12 casos en el período; Hepatitis A: 5 casos en el período.",
+  "etiquetas": [
+   "curva epidemica",
+   "boletin",
+   "covid-19",
+   "dengue",
+   "hepatitis A"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 32 a 36 de 2025"
+ },
+ {
+  "archivo": "boletin_07_mapa.png",
+  "descripcion": "Mapa esquematico de Caldas con circulos proporcionales al número de casos de SARS-CoV-2 por municipio entre el 4 de agosto de 2025 y el 7 de septiembre de 2025. Municipios con más casos: Villamaría (4), Aguadas (3), Riosucio (3).",
+  "etiquetas": [
+   "mapa de casos",
+   "boletin",
+   "covid-19"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 32 a 36 de 2025"
+ },
+ {
+  "archivo": "boletin_08_curva.png",
+  "descripcion": "Grafica de lineas con los casos semanales de Hepatitis A, SARS-CoV-2, Dengue en Caldas entre el 8 de septiembre de 2025 y el 12 de octubre de 2025. Hepatitis A: 49 casos en el período; SARS-CoV-2: 10 casos en el período; Dengue: 7 casos en el período.",
+  "etiquetas": [
+   "curva epidemica",
+   "boletin",
+   "hepatitis A",
+   "covid-19",
+   "dengue"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 37 a 41 de 2025"
+ },
+ {
+  "archivo": "boletin_08_mapa.png",
+  "descripcion": "Mapa esquematico de Caldas con circulos proporcionales al número de casos de Hepatitis A por municipio entre el 8 de septiembre de 2025 y el 12 de octubre de 2025. Municipios con más casos: Riosucio (49).",
+  "etiquetas": [
+   "mapa de casos",
+   "boletin",
+   "hepatitis A"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 37 a 41 de 2025"
+ },
+ {
+  "archivo": "boletin_09_curva.png",
+  "descripcion": "Grafica de lineas con los casos semanales de Paperas, Dengue, Hepatitis A en Caldas entre el 13 de octubre de 2025 y el 16 de noviembre de 2025. Paperas: 26 casos en el período; Dengue: 6 casos en el período; Hepatitis A: 6 casos en el período.",
+  "etiquetas": [
+   "curva epidemica",
+   "boletin",
+   "dengue",
+   "hepatitis A"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 42 a 46 de 2025"
+ },
+ {
+  "archivo": "boletin_09_mapa.png",
+  "descripcion": "Mapa esquematico de Caldas con circulos proporcionales al número de casos de Paperas por municipio entre el 13 de octubre de 2025 y el 16 de noviembre de 2025. Municipios con más casos: Salamina (26).",
+  "etiquetas": [
+   "mapa de casos",
+   "boletin"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 42 a 46 de 2025"
+ },
+ {
+  "archivo": "boletin_10_curva.png",
+  "descripcion": "Grafica de lineas con los casos semanales de Dengue, SARS-CoV-2, Paperas en Caldas entre el 17 de noviembre de 2025 y el 21 de diciembre de 2025. Dengue: 2 casos en el período; SARS-CoV-2: 1 casos en el período; Paperas: 1 casos en el período.",
+  "etiquetas": [
+   "curva epidemica",
+   "boletin",
+   "dengue",
+   "covid-19"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 47 a 51 de 2025"
+ },
+ {
+  "archivo": "boletin_10_mapa.png",
+  "descripcion": "Mapa esquematico de Caldas con circulos proporcionales al número de casos de Dengue por municipio entre el 17 de noviembre de 2025 y el 21 de diciembre de 2025. Municipios con más casos: Chinchiná (1), La Dorada (1).",
+  "etiquetas": [
+   "mapa de casos",
+   "boletin",
+   "dengue"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 47 a 51 de 2025"
+ },
+ {
+  "archivo": "boletin_11_curva.png",
+  "descripcion": "Grafica de lineas con los casos semanales de SARS-CoV-2 en Caldas entre el 22 de diciembre de 2025 y el 25 de enero de 2026. SARS-CoV-2: 1 casos en el período.",
+  "etiquetas": [
+   "curva epidemica",
+   "boletin",
+   "covid-19"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 52 a 4 de 2026"
+ },
+ {
+  "archivo": "boletin_11_mapa.png",
+  "descripcion": "Mapa esquematico de Caldas con circulos proporcionales al número de casos de SARS-CoV-2 por municipio entre el 22 de diciembre de 2025 y el 25 de enero de 2026. Municipios con más casos: Villamaría (1).",
+  "etiquetas": [
+   "mapa de casos",
+   "boletin",
+   "covid-19"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 52 a 4 de 2026"
+ },
+ {
+  "archivo": "boletin_12_curva.png",
+  "descripcion": "Grafica de lineas con los casos semanales de Dengue, Zika, SARS-CoV-2 en Caldas entre el 26 de enero de 2026 y el 1 de marzo de 2026. Dengue: 69 casos en el período; Zika: 6 casos en el período; SARS-CoV-2: 3 casos en el período.",
+  "etiquetas": [
+   "curva epidemica",
+   "boletin",
+   "dengue",
+   "zika",
+   "covid-19"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 5 a 9 de 2026"
+ },
+ {
+  "archivo": "boletin_12_mapa.png",
+  "descripcion": "Mapa esquematico de Caldas con circulos proporcionales al número de casos de Dengue por municipio entre el 26 de enero de 2026 y el 1 de marzo de 2026. Municipios con más casos: La Dorada (58), Chinchiná (11).",
+  "etiquetas": [
+   "mapa de casos",
+   "boletin",
+   "dengue"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 5 a 9 de 2026"
+ },
+ {
+  "archivo": "boletin_13_curva.png",
+  "descripcion": "Grafica de lineas con los casos semanales de Dengue, SARS-CoV-2, Zika en Caldas entre el 2 de marzo de 2026 y el 5 de abril de 2026. Dengue: 294 casos en el período; SARS-CoV-2: 12 casos en el período; Zika: 6 casos en el período.",
+  "etiquetas": [
+   "curva epidemica",
+   "boletin",
+   "dengue",
+   "covid-19",
+   "zika"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 10 a 14 de 2026"
+ },
+ {
+  "archivo": "boletin_13_mapa.png",
+  "descripcion": "Mapa esquematico de Caldas con circulos proporcionales al número de casos de Dengue por municipio entre el 2 de marzo de 2026 y el 5 de abril de 2026. Municipios con más casos: La Dorada (163), Chinchiná (93), Palestina (38).",
+  "etiquetas": [
+   "mapa de casos",
+   "boletin",
+   "dengue"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 10 a 14 de 2026"
+ },
+ {
+  "archivo": "boletin_14_curva.png",
+  "descripcion": "Grafica de lineas con los casos semanales de Dengue, Influenza A, SARS-CoV-2 en Caldas entre el 6 de abril de 2026 y el 10 de mayo de 2026. Dengue: 117 casos en el período; Influenza A: 83 casos en el período; SARS-CoV-2: 14 casos en el período.",
+  "etiquetas": [
+   "curva epidemica",
+   "boletin",
+   "dengue",
+   "influenza",
+   "covid-19"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 15 a 19 de 2026"
+ },
+ {
+  "archivo": "boletin_14_mapa.png",
+  "descripcion": "Mapa esquematico de Caldas con circulos proporcionales al número de casos de Dengue por municipio entre el 6 de abril de 2026 y el 10 de mayo de 2026. Municipios con más casos: Palestina (42), La Dorada (39), Chinchiná (36).",
+  "etiquetas": [
+   "mapa de casos",
+   "boletin",
+   "dengue"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 15 a 19 de 2026"
+ },
+ {
+  "archivo": "boletin_15_curva.png",
+  "descripcion": "Grafica de lineas con los casos semanales de Influenza A, SARS-CoV-2, Dengue en Caldas entre el 11 de mayo de 2026 y el 14 de junio de 2026. Influenza A: 97 casos en el período; SARS-CoV-2: 11 casos en el período; Dengue: 1 casos en el período.",
+  "etiquetas": [
+   "curva epidemica",
+   "boletin",
+   "influenza",
+   "covid-19",
+   "dengue"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 20 a 24 de 2026"
+ },
+ {
+  "archivo": "boletin_15_mapa.png",
+  "descripcion": "Mapa esquematico de Caldas con circulos proporcionales al número de casos de Influenza A por municipio entre el 11 de mayo de 2026 y el 14 de junio de 2026. Municipios con más casos: Villamaría (29), Chinchiná (27), Neira (26).",
+  "etiquetas": [
+   "mapa de casos",
+   "boletin",
+   "influenza"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 20 a 24 de 2026"
+ },
+ {
+  "archivo": "boletin_16_curva.png",
+  "descripcion": "Grafica de lineas con los casos semanales de SARS-CoV-2, Dengue en Caldas entre el 15 de junio de 2026 y el 19 de julio de 2026. SARS-CoV-2: 12 casos en el período; Dengue: 5 casos en el período.",
+  "etiquetas": [
+   "curva epidemica",
+   "boletin",
+   "covid-19",
+   "dengue"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 25 a 29 de 2026"
+ },
+ {
+  "archivo": "boletin_16_mapa.png",
+  "descripcion": "Mapa esquematico de Caldas con circulos proporcionales al número de casos de SARS-CoV-2 por municipio entre el 15 de junio de 2026 y el 19 de julio de 2026. Municipios con más casos: Riosucio (2), Villamaría (2), Anserma (2).",
+  "etiquetas": [
+   "mapa de casos",
+   "boletin",
+   "covid-19"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 25 a 29 de 2026"
+ },
+ {
+  "archivo": "boletin_17_curva.png",
+  "descripcion": "Grafica de lineas con los casos semanales de SARS-CoV-2, Dengue, Varicela en Caldas entre el 20 de julio de 2026 y el 23 de agosto de 2026. SARS-CoV-2: 14 casos en el período; Dengue: 9 casos en el período; Varicela: 8 casos en el período.",
+  "etiquetas": [
+   "curva epidemica",
+   "boletin",
+   "covid-19",
+   "dengue",
+   "varicela"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 30 a 34 de 2026"
+ },
+ {
+  "archivo": "boletin_17_mapa.png",
+  "descripcion": "Mapa esquematico de Caldas con circulos proporcionales al número de casos de SARS-CoV-2 por municipio entre el 20 de julio de 2026 y el 23 de agosto de 2026. Municipios con más casos: Chinchiná (2), Neira (2), Victoria (2).",
+  "etiquetas": [
+   "mapa de casos",
+   "boletin",
+   "covid-19"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 30 a 34 de 2026"
+ },
+ {
+  "archivo": "boletin_18_curva.png",
+  "descripcion": "Grafica de lineas con los casos semanales de Varicela, Dengue, SARS-CoV-2 en Caldas entre el 24 de agosto de 2026 y el 27 de septiembre de 2026. Varicela: 32 casos en el período; Dengue: 19 casos en el período; SARS-CoV-2: 10 casos en el período.",
+  "etiquetas": [
+   "curva epidemica",
+   "boletin",
+   "varicela",
+   "dengue",
+   "covid-19"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 35 a 39 de 2026"
+ },
+ {
+  "archivo": "boletin_18_mapa.png",
+  "descripcion": "Mapa esquematico de Caldas con circulos proporcionales al número de casos de Varicela por municipio entre el 24 de agosto de 2026 y el 27 de septiembre de 2026. Municipios con más casos: Anserma (32).",
+  "etiquetas": [
+   "mapa de casos",
+   "boletin",
+   "varicela"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 35 a 39 de 2026"
+ },
+ {
+  "archivo": "boletin_19_curva.png",
+  "descripcion": "Grafica de lineas con los casos semanales de Dengue, SARS-CoV-2 en Caldas entre el 28 de septiembre de 2026 y el 1 de noviembre de 2026. Dengue: 5 casos en el período; SARS-CoV-2: 1 casos en el período.",
+  "etiquetas": [
+   "curva epidemica",
+   "boletin",
+   "dengue",
+   "covid-19"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 40 a 44 de 2026"
+ },
+ {
+  "archivo": "boletin_19_mapa.png",
+  "descripcion": "Mapa esquematico de Caldas con circulos proporcionales al número de casos de Dengue por municipio entre el 28 de septiembre de 2026 y el 1 de noviembre de 2026. Municipios con más casos: Victoria (3), La Dorada (2).",
+  "etiquetas": [
+   "mapa de casos",
+   "boletin",
+   "dengue"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 40 a 44 de 2026"
+ },
+ {
+  "archivo": "boletin_20_curva.png",
+  "descripcion": "Grafica de lineas con los casos semanales de SARS-CoV-2, Dengue en Caldas entre el 2 de noviembre de 2026 y el 29 de noviembre de 2026. SARS-CoV-2: 2 casos en el período; Dengue: 1 casos en el período.",
+  "etiquetas": [
+   "curva epidemica",
+   "boletin",
+   "covid-19",
+   "dengue"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 45 a 48 de 2026"
+ },
+ {
+  "archivo": "boletin_20_mapa.png",
+  "descripcion": "Mapa esquematico de Caldas con circulos proporcionales al número de casos de SARS-CoV-2 por municipio entre el 2 de noviembre de 2026 y el 29 de noviembre de 2026. Municipios con más casos: Palestina (1), Riosucio (1).",
+  "etiquetas": [
+   "mapa de casos",
+   "boletin",
+   "covid-19"
+  ],
+  "documento": "Boletín epidemiológico de Caldas, semanas 45 a 48 de 2026"
+ },
+ {
+  "archivo": "brote_01_curva.png",
+  "descripcion": "Curva epidémica en barras del brote de Dengue en La Dorada entre el 2 de febrero de 2026 y el 26 de abril de 2026: casos nuevos por semana, con el pico en la semana del 9 de marzo de 2026 (43 casos) y 260 casos en total.",
+  "etiquetas": [
+   "curva epidemica",
+   "brote",
+   "dengue"
+  ],
+  "documento": "Informe de brote de Dengue en La Dorada, 2026"
+ },
+ {
+  "archivo": "brote_01_sintomas.png",
+  "descripcion": "Grafica de barras horizontales con el porcentaje de casos que presentó cada síntoma en el brote de Dengue en La Dorada: fiebre 91 %, mialgias 75 %, cefalea 74 %, dolor retroocular 58 %, artralgias 43 %.",
+  "etiquetas": [
+   "sintomas",
+   "brote",
+   "dengue"
+  ],
+  "documento": "Informe de brote de Dengue en La Dorada, 2026"
+ },
+ {
+  "archivo": "brote_02_curva.png",
+  "descripcion": "Curva epidémica en barras del brote de Dengue en Chinchiná entre el 16 de febrero de 2026 y el 3 de mayo de 2026: casos nuevos por semana, con el pico en la semana del 23 de marzo de 2026 (26 casos) y 140 casos en total.",
+  "etiquetas": [
+   "curva epidemica",
+   "brote",
+   "dengue"
+  ],
+  "documento": "Informe de brote de Dengue en Chinchiná, 2026"
+ },
+ {
+  "archivo": "brote_02_sintomas.png",
+  "descripcion": "Grafica de barras horizontales con el porcentaje de casos que presentó cada síntoma en el brote de Dengue en Chinchiná: fiebre 91 %, mialgias 79 %, cefalea 74 %, dolor retroocular 60 %, artralgias 51 %.",
+  "etiquetas": [
+   "sintomas",
+   "brote",
+   "dengue"
+  ],
+  "documento": "Informe de brote de Dengue en Chinchiná, 2026"
+ },
+ {
+  "archivo": "brote_03_curva.png",
+  "descripcion": "Curva epidémica en barras del brote de Dengue en Palestina entre el 1 de marzo de 2026 y el 10 de mayo de 2026: casos nuevos por semana, con el pico en la semana del 6 de abril de 2026 (16 casos) y 80 casos en total.",
+  "etiquetas": [
+   "curva epidemica",
+   "brote",
+   "dengue"
+  ],
+  "documento": "Informe de brote de Dengue en Palestina, 2026"
+ },
+ {
+  "archivo": "brote_03_sintomas.png",
+  "descripcion": "Grafica de barras horizontales con el porcentaje de casos que presentó cada síntoma en el brote de Dengue en Palestina: fiebre 89 %, cefalea 75 %, mialgias 69 %, dolor retroocular 54 %, artralgias 54 %.",
+  "etiquetas": [
+   "sintomas",
+   "brote",
+   "dengue"
+  ],
+  "documento": "Informe de brote de Dengue en Palestina, 2026"
+ },
+ {
+  "archivo": "brote_04_curva.png",
+  "descripcion": "Curva epidémica en barras del brote de Sarampión en Manizales entre el 3 de marzo de 2025 y el 25 de mayo de 2025: casos nuevos por semana, con el pico en la semana del 7 de abril de 2025 (14 casos) y 70 casos en total.",
+  "etiquetas": [
+   "curva epidemica",
+   "brote",
+   "sarampion"
+  ],
+  "documento": "Informe de brote de Sarampión en Manizales, 2025"
+ },
+ {
+  "archivo": "brote_04_sintomas.png",
+  "descripcion": "Grafica de barras horizontales con el porcentaje de casos que presentó cada síntoma en el brote de Sarampión en Manizales: fiebre 86 %, erupción cutanea 83 %, tos 79 %, rinorrea 59 %, conjuntivitis 56 %.",
+  "etiquetas": [
+   "sintomas",
+   "brote",
+   "sarampion"
+  ],
+  "documento": "Informe de brote de Sarampión en Manizales, 2025"
+ },
+ {
+  "archivo": "brote_05_curva.png",
+  "descripcion": "Curva epidémica en barras del brote de Sarampión en Villamaría entre el 17 de marzo de 2025 y el 18 de mayo de 2025: casos nuevos por semana, con el pico en la semana del 7 de abril de 2025 (8 casos) y 35 casos en total.",
+  "etiquetas": [
+   "curva epidemica",
+   "brote",
+   "sarampion"
+  ],
+  "documento": "Informe de brote de Sarampión en Villamaría, 2025"
+ },
+ {
+  "archivo": "brote_05_sintomas.png",
+  "descripcion": "Grafica de barras horizontales con el porcentaje de casos que presentó cada síntoma en el brote de Sarampión en Villamaría: fiebre 100 %, erupción cutanea 97 %, tos 80 %, rinorrea 77 %, conjuntivitis 71 %.",
+  "etiquetas": [
+   "sintomas",
+   "brote",
+   "sarampion"
+  ],
+  "documento": "Informe de brote de Sarampión en Villamaría, 2025"
+ },
+ {
+  "archivo": "brote_06_curva.png",
+  "descripcion": "Curva epidémica en barras del brote de Hepatitis A en Riosucio entre el 25 de agosto de 2025 y el 26 de octubre de 2025: casos nuevos por semana, con el pico en la semana del 15 de septiembre de 2025 (14 casos) y 60 casos en total.",
+  "etiquetas": [
+   "curva epidemica",
+   "brote",
+   "hepatitis A"
+  ],
+  "documento": "Informe de brote de Hepatitis A en Riosucio, 2025"
+ },
+ {
+  "archivo": "brote_06_sintomas.png",
+  "descripcion": "Grafica de barras horizontales con el porcentaje de casos que presentó cada síntoma en el brote de Hepatitis A en Riosucio: fatiga 78 %, ictericia 67 %, dolor abdominal 53 %, fiebre 53 %, vómito 38 %.",
+  "etiquetas": [
+   "sintomas",
+   "brote",
+   "hepatitis A"
+  ],
+  "documento": "Informe de brote de Hepatitis A en Riosucio, 2025"
+ },
+ {
+  "archivo": "brote_07_curva.png",
+  "descripcion": "Curva epidémica en barras del brote de Influenza A en Manizales, Villamaría, Neira, Chinchiná entre el 1 de abril de 2025 y el 15 de junio de 2025: casos nuevos por semana, con el pico en la semana del 5 de mayo de 2025 (47 casos) y 220 casos en total.",
+  "etiquetas": [
+   "curva epidemica",
+   "brote",
+   "influenza"
+  ],
+  "documento": "Informe de brote de Influenza A en Manizales, Villamaría, Neira, Chinchiná, 2025"
+ },
+ {
+  "archivo": "brote_07_sintomas.png",
+  "descripcion": "Grafica de barras horizontales con el porcentaje de casos que presentó cada síntoma en el brote de Influenza A en Manizales, Villamaría, Neira, Chinchiná: fiebre 86 %, tos 83 %, mialgias 64 %, cefalea 60 %, fatiga 57 %.",
+  "etiquetas": [
+   "sintomas",
+   "brote",
+   "influenza"
+  ],
+  "documento": "Informe de brote de Influenza A en Manizales, Villamaría, Neira, Chinchiná, 2025"
+ },
+ {
+  "archivo": "brote_08_curva.png",
+  "descripcion": "Curva epidémica en barras del brote de Chikungunya en Supía entre el 2 de junio de 2025 y el 10 de agosto de 2025: casos nuevos por semana, con el pico en la semana del 23 de junio de 2025 (8 casos) y 45 casos en total.",
+  "etiquetas": [
+   "curva epidemica",
+   "brote",
+   "chikungunya"
+  ],
+  "documento": "Informe de brote de Chikungunya en Supía, 2025"
+ },
+ {
+  "archivo": "brote_08_sintomas.png",
+  "descripcion": "Grafica de barras horizontales con el porcentaje de casos que presentó cada síntoma en el brote de Chikungunya en Supía: fiebre 82 %, artralgias 80 %, mialgias 62 %, cefalea 47 %, erupción cutanea 36 %.",
+  "etiquetas": [
+   "sintomas",
+   "brote",
+   "chikungunya"
+  ],
+  "documento": "Informe de brote de Chikungunya en Supía, 2025"
+ },
+ {
+  "archivo": "brote_09_curva.png",
+  "descripcion": "Curva epidémica en barras del brote de Varicela en Anserma entre el 3 de agosto de 2026 y el 27 de septiembre de 2026: casos nuevos por semana, con el pico en la semana del 24 de agosto de 2026 (12 casos) y 40 casos en total.",
+  "etiquetas": [
+   "curva epidemica",
+   "brote",
+   "varicela"
+  ],
+  "documento": "Informe de brote de Varicela en Anserma, 2026"
+ },
+ {
+  "archivo": "brote_09_sintomas.png",
+  "descripcion": "Grafica de barras horizontales con el porcentaje de casos que presentó cada síntoma en el brote de Varicela en Anserma: vesículas 82 %, fiebre 65 %, fatiga 30 %, cefalea 20 %.",
+  "etiquetas": [
+   "sintomas",
+   "brote",
+   "varicela"
+  ],
+  "documento": "Informe de brote de Varicela en Anserma, 2026"
+ },
+ {
+  "archivo": "brote_10_curva.png",
+  "descripcion": "Curva epidémica en barras del brote de Paperas en Salamina entre el 29 de septiembre de 2025 y el 30 de noviembre de 2025: casos nuevos por semana, con el pico en la semana del 27 de octubre de 2025 (7 casos) y 30 casos en total.",
+  "etiquetas": [
+   "curva epidemica",
+   "brote"
+  ],
+  "documento": "Informe de brote de Paperas en Salamina, 2025"
+ },
+ {
+  "archivo": "brote_10_sintomas.png",
+  "descripcion": "Grafica de barras horizontales con el porcentaje de casos que presentó cada síntoma en el brote de Paperas en Salamina: inflamación de parótidas 90 %, fiebre 63 %, cefalea 47 %, fatiga 40 %.",
+  "etiquetas": [
+   "sintomas",
+   "brote"
+  ],
+  "documento": "Informe de brote de Paperas en Salamina, 2025"
+ },
+ {
+  "archivo": "guia_01_esquema.png",
+  "descripcion": "Infografia de la guía de vacunación: triple viral (srp): linea de tiempo con los pasos 1) Dosis 1 - 12 meses; 2) Dosis 2 (refuerzo) - 18 meses.",
+  "etiquetas": [
+   "esquema de vacunacion",
+   "sarampion"
+  ],
+  "documento": "Guía de vacunación: triple viral (SRP)"
+ },
+ {
+  "archivo": "guia_02_esquema.png",
+  "descripcion": "Infografia de la guía de vacunación: fiebre amarilla: linea de tiempo con los pasos 1) Dosis única - 1 a 59 años en zonas de riesgo.",
+  "etiquetas": [
+   "esquema de vacunacion",
+   "fiebre amarilla"
+  ],
+  "documento": "Guía de vacunación: fiebre amarilla"
+ },
+ {
+  "archivo": "guia_03_esquema.png",
+  "descripcion": "Infografia de la guía de vacunación: influenza estacional: linea de tiempo con los pasos 1) Dosis anual - antes de abril; 2) Repetir - cada año.",
+  "etiquetas": [
+   "esquema de vacunacion",
+   "influenza"
+  ],
+  "documento": "Guía de vacunación: influenza estacional"
+ },
+ {
+  "archivo": "guia_04_esquema.png",
+  "descripcion": "Infografia de la guía de vacunación: covid-19 con vacuna arnm: linea de tiempo con los pasos 1) Dosis 1 - inicio; 2) Dosis 2 - 21 a 28 días; 3) Refuerzo - anual en grupos de riesgo.",
+  "etiquetas": [
+   "esquema de vacunacion",
+   "covid-19"
+  ],
+  "documento": "Guía de vacunación: COVID-19 con vacuna ARNm"
+ },
+ {
+  "archivo": "guia_05_esquema.png",
+  "descripcion": "Infografia de la guía de vacunación: varicela: linea de tiempo con los pasos 1) Dosis 1 - 12 meses; 2) Dosis 2 - 5 años.",
+  "etiquetas": [
+   "esquema de vacunacion",
+   "varicela"
+  ],
+  "documento": "Guía de vacunación: varicela"
+ },
+ {
+  "archivo": "guia_06_esquema.png",
+  "descripcion": "Infografia de la guía de vacunación: hepatitis a: linea de tiempo con los pasos 1) Dosis única - 12 meses.",
+  "etiquetas": [
+   "esquema de vacunacion",
+   "hepatitis A"
+  ],
+  "documento": "Guía de vacunación: hepatitis A"
+ },
+ {
+  "archivo": "guia_07_esquema.png",
+  "descripcion": "Infografia de la guía de vacunación: dengue con vacuna tetravalente tak-003: linea de tiempo con los pasos 1) Dosis 1 - mes 0; 2) Dosis 2 - mes 3.",
+  "etiquetas": [
+   "esquema de vacunacion",
+   "dengue"
+  ],
+  "documento": "Guía de vacunación: dengue con vacuna tetravalente TAK-003"
+ },
+ {
+  "archivo": "guia_08_esquema.png",
+  "descripcion": "Infografia de la lineamientos de vacunación para grupos de riesgo: linea de tiempo con los pasos 1) Diabetes - influenza + COVID-19; 2) Embarazo - influenza + COVID-19 + Tdap; 3) Inmunosupresión - solo inactivadas.",
+  "etiquetas": [
+   "esquema de vacunacion",
+   "influenza",
+   "covid-19"
+  ],
+  "documento": "Lineamientos de vacunación para grupos de riesgo"
+ },
+ {
+  "archivo": "guia_09_esquema.png",
+  "descripcion": "Infografia de la manejo de eventos supuestamente atribuidos a la vacunación (esavi): linea de tiempo con los pasos 1) Leve - cede solo; 2) Moderado - requiere consulta; 3) Grave - notificar en 24 h.",
+  "etiquetas": [
+   "esquema de vacunacion"
+  ],
+  "documento": "Manejo de eventos supuestamente atribuidos a la vacunación (ESAVI)"
+ },
+ {
+  "archivo": "guia_10_esquema.png",
+  "descripcion": "Infografia de la cadena de frío y manejo de lotes de vacunas: linea de tiempo con los pasos 1) Recepcion - verificar lote; 2) Nevera - +2 a +8 grados; 3) Aplicacion - registrar lote y fecha.",
+  "etiquetas": [
+   "esquema de vacunacion"
+  ],
+  "documento": "Cadena de frío y manejo de lotes de vacunas"
+ },
+ {
+  "archivo": "campana_01_dosis.png",
+  "descripcion": "Grafica de barras agrupadas con las primeras y segundas dosis de Triple viral (SRP) aplicadas por municipio: Manizales 222 primeras y 147 segundas; Villamaría 52 primeras y 29 segundas; Neira 23 primeras y 18 segundas. Período: 12 de mayo de 2025 a 30 de septiembre de 2025.",
+  "etiquetas": [
+   "cobertura de vacunacion",
+   "campana",
+   "sarampion"
+  ],
+  "documento": "Reporte de la campaña de vacunación triple viral (SRP) 2025 en Manizales, Villamaría y Neira"
+ },
+ {
+  "archivo": "campana_01_eventos.png",
+  "descripcion": "Grafica de barras con el porcentaje de dosis de Triple viral (SRP) que tuvieron algún evento adverso, por lote: SRP-2025-02 15 %, SRP-2025-03 32 %.",
+  "etiquetas": [
+   "eventos adversos",
+   "campana",
+   "sarampion"
+  ],
+  "documento": "Reporte de la campaña de vacunación triple viral (SRP) 2025 en Manizales, Villamaría y Neira"
+ },
+ {
+  "archivo": "campana_02_dosis.png",
+  "descripcion": "Grafica de barras con las dosis de Influenza estacional aplicadas por municipio: Manizales 174, La Dorada 37, Villamaría 33, Riosucio 32, Anserma 31. Período: 1 de abril de 2025 a 27 de junio de 2025.",
+  "etiquetas": [
+   "cobertura de vacunacion",
+   "campana",
+   "influenza"
+  ],
+  "documento": "Reporte de vacunación contra influenza estacional 2025"
+ },
+ {
+  "archivo": "campana_02_eventos.png",
+  "descripcion": "Grafica de barras con el porcentaje de dosis de Influenza estacional que tuvieron algún evento adverso, por lote: FLU-2025-A 10 %.",
+  "etiquetas": [
+   "eventos adversos",
+   "campana",
+   "influenza"
+  ],
+  "documento": "Reporte de vacunación contra influenza estacional 2025"
+ },
+ {
+  "archivo": "campana_03_dosis.png",
+  "descripcion": "Grafica de barras agrupadas con las primeras y segundas dosis de Influenza estacional aplicadas por municipio: Manizales 14 primeras y 151 segundas; Neira 3 primeras y 17 segundas; Palestina 3 primeras y 15 segundas; Villamaría 3 primeras y 31 segundas; Riosucio 3 primeras y 28 segundas; La Dorada 2 primeras y 35 segundas; Aguadas 2 primeras y 15 segundas; Salamina 2 primeras y 15 segundas; Anserma 2 primeras y 23 segundas; Chinchiná 1 primeras y 27 segundas. Período: 9 de marzo de 2026 a 29 de mayo de 2026.",
+  "etiquetas": [
+   "cobertura de vacunacion",
+   "campana",
+   "influenza"
+  ],
+  "documento": "Reporte de vacunación contra influenza estacional 2026"
+ },
+ {
+  "archivo": "campana_03_eventos.png",
+  "descripcion": "Grafica de barras con el porcentaje de dosis de Influenza estacional que tuvieron algún evento adverso, por lote: FLU-2026-A 13 %.",
+  "etiquetas": [
+   "eventos adversos",
+   "campana",
+   "influenza"
+  ],
+  "documento": "Reporte de vacunación contra influenza estacional 2026"
+ },
+ {
+  "archivo": "campana_04_dosis.png",
+  "descripcion": "Grafica de barras agrupadas con las primeras y segundas dosis de COVID-19 ARNm aplicadas por municipio: Manizales 53 primeras y 42 segundas; Riosucio 18 primeras y 16 segundas; Villamaría 16 primeras y 11 segundas; La Dorada 11 primeras y 7 segundas; Aguadas 8 primeras y 8 segundas; Anserma 8 primeras y 4 segundas; Salamina 7 primeras y 5 segundas; Chinchiná 7 primeras y 7 segundas; Neira 7 primeras y 6 segundas; Supía 6 primeras y 5 segundas; Palestina 5 primeras y 5 segundas; Victoria 4 primeras y 2 segundas. Período: 3 de febrero de 2025 a 31 de mayo de 2025.",
+  "etiquetas": [
+   "cobertura de vacunacion",
+   "campana",
+   "covid-19"
+  ],
+  "documento": "Reporte de vacunación COVID-19 ARNm 2025"
+ },
+ {
+  "archivo": "campana_04_eventos.png",
+  "descripcion": "Grafica de barras con el porcentaje de dosis de COVID-19 ARNm que tuvieron algún evento adverso, por lote: COV-2025-01 36 %.",
+  "etiquetas": [
+   "eventos adversos",
+   "campana",
+   "covid-19"
+  ],
+  "documento": "Reporte de vacunación COVID-19 ARNm 2025"
+ },
+ {
+  "archivo": "campana_05_dosis.png",
+  "descripcion": "Grafica de barras agrupadas con las primeras y segundas dosis de COVID-19 ARNm aplicadas por municipio: Manizales 37 primeras y 1 segundas; Villamaría 7 primeras y 1 segundas; Salamina 6 primeras y 0 segundas; Chinchiná 6 primeras y 0 segundas; La Dorada 5 primeras y 0 segundas; Neira 5 primeras y 1 segundas; Victoria 4 primeras y 1 segundas; Anserma 4 primeras y 0 segundas; Supía 3 primeras y 0 segundas; Palestina 3 primeras y 0 segundas; Aguadas 2 primeras y 0 segundas; Riosucio 2 primeras y 0 segundas. Período: 2 de febrero de 2026 a 30 de abril de 2026.",
+  "etiquetas": [
+   "cobertura de vacunacion",
+   "campana",
+   "covid-19"
+  ],
+  "documento": "Reporte de vacunación COVID-19 ARNm para mayores de 60 años, 2026"
+ },
+ {
+  "archivo": "campana_05_eventos.png",
+  "descripcion": "Grafica de barras con el porcentaje de dosis de COVID-19 ARNm que tuvieron algún evento adverso, por lote: COV-2026-01 29 %.",
+  "etiquetas": [
+   "eventos adversos",
+   "campana",
+   "covid-19"
+  ],
+  "documento": "Reporte de vacunación COVID-19 ARNm para mayores de 60 años, 2026"
+ },
+ {
+  "archivo": "campana_06_dosis.png",
+  "descripcion": "Grafica de barras agrupadas con las primeras y segundas dosis de Dengue tetravalente (TAK-003) aplicadas por municipio: La Dorada 66 primeras y 34 segundas; Palestina 33 primeras y 20 segundas; Chinchiná 33 primeras y 21 segundas. Período: 4 de mayo de 2026 a 30 de noviembre de 2026.",
+  "etiquetas": [
+   "cobertura de vacunacion",
+   "campana",
+   "dengue"
+  ],
+  "documento": "Reporte de la campaña de vacunación contra el dengue (TAK-003) 2026"
+ },
+ {
+  "archivo": "campana_06_eventos.png",
+  "descripcion": "Grafica de barras con el porcentaje de dosis de Dengue tetravalente (TAK-003) que tuvieron algún evento adverso, por lote: DEN-2026-01 20 %, DEN-2026-02 23 %.",
+  "etiquetas": [
+   "eventos adversos",
+   "campana",
+   "dengue"
+  ],
+  "documento": "Reporte de la campaña de vacunación contra el dengue (TAK-003) 2026"
+ },
+ {
+  "archivo": "campana_07_dosis.png",
+  "descripcion": "Grafica de barras con las dosis de Fiebre amarilla aplicadas por municipio: La Dorada 84, Victoria 19. Período: 7 de julio de 2025 a 26 de septiembre de 2025.",
+  "etiquetas": [
+   "cobertura de vacunacion",
+   "campana",
+   "fiebre amarilla"
+  ],
+  "documento": "Reporte de vacunación contra fiebre amarilla 2025 en La Dorada y Victoria"
+ },
+ {
+  "archivo": "campana_07_eventos.png",
+  "descripcion": "Grafica de barras con el porcentaje de dosis de Fiebre amarilla que tuvieron algún evento adverso, por lote: FA-2025-01 20 %.",
+  "etiquetas": [
+   "eventos adversos",
+   "campana",
+   "fiebre amarilla"
+  ],
+  "documento": "Reporte de vacunación contra fiebre amarilla 2025 en La Dorada y Victoria"
+ },
+ {
+  "archivo": "campana_08_dosis.png",
+  "descripcion": "Grafica de barras con las dosis de Hepatitis A aplicadas por municipio: Riosucio 64. Período: 6 de octubre de 2025 a 28 de noviembre de 2025.",
+  "etiquetas": [
+   "cobertura de vacunacion",
+   "campana",
+   "hepatitis A"
+  ],
+  "documento": "Reporte de vacunación contra hepatitis A en Riosucio, 2025"
+ },
+ {
+  "archivo": "campana_08_eventos.png",
+  "descripcion": "Grafica de barras con el porcentaje de dosis de Hepatitis A que tuvieron algún evento adverso, por lote: HEPA-2025-01 9 %.",
+  "etiquetas": [
+   "eventos adversos",
+   "campana",
+   "hepatitis A"
+  ],
+  "documento": "Reporte de vacunación contra hepatitis A en Riosucio, 2025"
+ },
+ {
+  "archivo": "campana_09_dosis.png",
+  "descripcion": "Grafica de barras con las dosis de Varicela aplicadas por municipio: Anserma 21. Período: 7 de septiembre de 2026 a 23 de octubre de 2026.",
+  "etiquetas": [
+   "cobertura de vacunacion",
+   "campana",
+   "varicela"
+  ],
+  "documento": "Reporte de vacunación contra varicela en Anserma, 2026"
+ },
+ {
+  "archivo": "campana_09_eventos.png",
+  "descripcion": "Grafica de barras con el porcentaje de dosis de Varicela que tuvieron algún evento adverso, por lote: VAR-2026-01 5 %.",
+  "etiquetas": [
+   "eventos adversos",
+   "campana",
+   "varicela"
+  ],
+  "documento": "Reporte de vacunación contra varicela en Anserma, 2026"
+ },
+ {
+  "archivo": "campana_10_dosis.png",
+  "descripcion": "Grafica de barras con las dosis de Triple viral (SRP) aplicadas por municipio: Anserma 4, Salamina 3, La Dorada 2, Chinchiná 2, Supía 2. Período: 12 de enero de 2026 a 30 de octubre de 2026.",
+  "etiquetas": [
+   "cobertura de vacunacion",
+   "campana",
+   "sarampion"
+  ],
+  "documento": "Reporte de vacunación de rutina con triple viral, 2026"
+ },
+ {
+  "archivo": "campana_10_eventos.png",
+  "descripcion": "Grafica de barras con el porcentaje de dosis de Triple viral (SRP) que tuvieron algún evento adverso, por lote: SRP-2026-01 7 %.",
+  "etiquetas": [
+   "eventos adversos",
+   "campana",
+   "sarampion"
+  ],
+  "documento": "Reporte de vacunación de rutina con triple viral, 2026"
+ },
+ {
+  "archivo": "en_01_chart.png",
+  "descripcion": "Grafica en ingles de los casos semanales de Sarampión reportados en Manizales, Villamaría entre el 1 de marzo de 2025 y el 31 de mayo de 2025, con el pico en la semana del 7 de abril de 2025 (22 casos).",
+  "etiquetas": [
+   "ingles",
+   "curva epidemica",
+   "sarampion"
+  ],
+  "documento": "Epidemiological update: measles in Caldas, Colombia (2025)"
+ },
+ {
+  "archivo": "en_02_chart.png",
+  "descripcion": "Grafica en ingles de los casos semanales de Dengue reportados en La Dorada, Chinchiná, Palestina entre el 1 de febrero de 2026 y el 31 de marzo de 2026, con el pico en la semana del 23 de marzo de 2026 (66 casos).",
+  "etiquetas": [
+   "ingles",
+   "curva epidemica",
+   "dengue"
+  ],
+  "documento": "Dengue situation report: Caldas, February-March 2026"
+ },
+ {
+  "archivo": "en_03_chart.png",
+  "descripcion": "Grafica en ingles de los casos semanales de Dengue reportados en La Dorada, Chinchiná, Palestina entre el 1 de abril de 2026 y el 31 de mayo de 2026, con el pico en la semana del 6 de abril de 2026 (52 casos).",
+  "etiquetas": [
+   "ingles",
+   "curva epidemica",
+   "dengue"
+  ],
+  "documento": "Dengue situation report: Caldas, April-May 2026"
+ },
+ {
+  "archivo": "en_04_chart.png",
+  "descripcion": "Grafica en ingles de los casos semanales de Influenza A reportados en Manizales, Villamaría, Neira, Chinchiná entre el 1 de abril de 2025 y el 30 de junio de 2025, con el pico en la semana del 5 de mayo de 2025 (47 casos).",
+  "etiquetas": [
+   "ingles",
+   "curva epidemica",
+   "influenza"
+  ],
+  "documento": "Influenza season summary 2025: central Caldas"
+ },
+ {
+  "archivo": "en_05_chart.png",
+  "descripcion": "Grafica en ingles de los casos semanales de Influenza A reportados en Manizales, Villamaría, Neira, Chinchiná entre el 1 de abril de 2026 y el 30 de junio de 2026, con el pico en la semana del 4 de mayo de 2026 (35 casos).",
+  "etiquetas": [
+   "ingles",
+   "curva epidemica",
+   "influenza"
+  ],
+  "documento": "Influenza season summary 2026: central Caldas"
+ },
+ {
+  "archivo": "en_06_chart.png",
+  "descripcion": "Grafica en ingles de los casos semanales de Hepatitis A reportados en Riosucio entre el 15 de agosto de 2025 y el 31 de octubre de 2025, con el pico en la semana del 15 de septiembre de 2025 (14 casos).",
+  "etiquetas": [
+   "ingles",
+   "curva epidemica",
+   "hepatitis A"
+  ],
+  "documento": "Hepatitis A outbreak in Riosucio, Caldas (2025)"
+ },
+ {
+  "archivo": "en_07_chart.png",
+  "descripcion": "Grafica en ingles de los casos semanales de Fiebre amarilla reportados en La Dorada, Victoria entre el 1 de mayo de 2025 y el 30 de septiembre de 2025, con el pico en la semana del 9 de junio de 2025 (1 casos).",
+  "etiquetas": [
+   "ingles",
+   "curva epidemica",
+   "fiebre amarilla"
+  ],
+  "documento": "Yellow fever surveillance and vaccination in the Magdalena Medio, 2025"
+ },
+ {
+  "archivo": "en_08_chart.png",
+  "descripcion": "Grafica en ingles de los casos semanales de Chikungunya reportados en Supía entre el 1 de junio de 2025 y el 31 de agosto de 2025, con el pico en la semana del 23 de junio de 2025 (8 casos).",
+  "etiquetas": [
+   "ingles",
+   "curva epidemica",
+   "chikungunya"
+  ],
+  "documento": "Chikungunya update: Supia, Caldas (2025)"
+ },
+ {
+  "archivo": "en_09_chart.png",
+  "descripcion": "Grafica en ingles de los casos semanales de SARS-CoV-2 reportados en Manizales, Villamaría, Chinchiná, La Dorada entre el 1 de enero de 2025 y el 30 de noviembre de 2026, con el pico en la semana del 21 de julio de 2025 (7 casos).",
+  "etiquetas": [
+   "ingles",
+   "curva epidemica",
+   "covid-19"
+  ],
+  "documento": "COVID-19 activity in Caldas, January 2025 to November 2026"
+ },
+ {
+  "archivo": "en_10_chart.png",
+  "descripcion": "Grafica en ingles de los casos semanales de Varicela reportados en Anserma entre el 1 de agosto de 2026 y el 30 de septiembre de 2026, con el pico en la semana del 24 de agosto de 2026 (12 casos).",
+  "etiquetas": [
+   "ingles",
+   "curva epidemica",
+   "varicela"
+  ],
+  "documento": "Varicella outbreak in a school in Anserma, Caldas (2026)"
+ }
+]

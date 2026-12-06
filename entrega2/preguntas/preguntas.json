@@ -1,0 +1,282 @@
+[
+ {
+  "id": 1,
+  "tipo_consulta": "hibrida",
+  "texto_pregunta": "¿Qué municipios de Caldas reportaron aumento de casos de dengue en 2026 y qué medidas se recomendaron?",
+  "ground_truth": "En 2026 hubo brotes de dengue en La Dorada (260 casos), Chinchiná (140 casos) y Palestina (80 casos). Se recomendó eliminar los criaderos del mosquito Aedes, usar toldillo y repelente, apoyar la fumigación focal, reconocer los signos de alarma y vacunar con la vacuna TAK-003 a las personas de 6 a 45 años de esos municipios.",
+  "filtros": {
+   "virus": "Dengue",
+   "vacuna": null,
+   "idioma": "es",
+   "fecha_desde": "2026-01-01",
+   "fecha_hasta": null,
+   "tipo_documento": null
+  }
+ },
+ {
+  "id": 2,
+  "tipo_consulta": "texto",
+  "texto_pregunta": "¿Cuáles son los signos de alarma del dengue?",
+  "ground_truth": "Los signos de alarma del dengue son dolor abdominal intenso y continuo, vómito persistente, sangrado de mucosas (encías o nariz), somnolencia o irritabilidad y disminución de la orina. Ante cualquiera de ellos se debe acudir de inmediato a urgencias y no automedicarse con ácido acetilsalicílico ni antiinflamatorios.",
+  "filtros": {
+   "virus": null,
+   "vacuna": null,
+   "idioma": null,
+   "fecha_desde": null,
+   "fecha_hasta": null,
+   "tipo_documento": null
+  }
+ },
+ {
+  "id": 3,
+  "tipo_consulta": "imagen",
+  "texto_pregunta": "Muéstrame la curva epidémica del brote de dengue en La Dorada",
+  "ground_truth": "La curva epidémica del brote de dengue en La Dorada en 2026 muestra los casos nuevos por semana entre febrero y abril, con el pico en la semana del 9 de marzo de 2026 (43 casos) y 260 casos en total.",
+  "filtros": {
+   "virus": null,
+   "vacuna": null,
+   "idioma": null,
+   "fecha_desde": null,
+   "fecha_hasta": null,
+   "tipo_documento": null
+  }
+ },
+ {
+  "id": 4,
+  "tipo_consulta": "hibrida",
+  "texto_pregunta": "¿Qué efectos adversos se reportaron con la vacuna triple viral y en qué lotes?",
+  "ground_truth": "En la campaña de triple viral de 2025 se usaron los lotes SRP-2025-02 (Manizales) y SRP-2025-03 (Villamaría y Neira). El lote SRP-2025-02 tuvo eventos en el 15 % de las dosis, principalmente fiebre, dolor en el sitio de inyeccion, linfadenopatia. El lote SRP-2025-03 tuvo eventos en el 32 % de las dosis, principalmente fiebre, erupcion leve, linfadenopatia. El lote SRP-2025-03 acumuló más eventos, sobre todo fiebre moderada y erupción leve; se revisó la cadena de frío, no se encontraron fallas de calidad y el lote quedó en observación.",
+  "filtros": {
+   "virus": null,
+   "vacuna": "Triple viral (SRP)",
+   "idioma": null,
+   "fecha_desde": null,
+   "fecha_hasta": null,
+   "tipo_documento": null
+  }
+ },
+ {
+  "id": 5,
+  "tipo_consulta": "hibrida",
+  "texto_pregunta": "¿Qué porcentaje de personas completó la segunda dosis de triple viral en cada municipio durante la campaña de 2025?",
+  "ground_truth": "En la campaña de triple viral de 2025: Manizales aplicó 222 primeras dosis y 147 segundas (66 % completó la segunda dosis); Villamaría aplicó 52 primeras dosis y 29 segundas (56 % completó la segunda dosis); Neira aplicó 23 primeras dosis y 18 segundas (78 % completó la segunda dosis).",
+  "filtros": {
+   "virus": null,
+   "vacuna": "Triple viral (SRP)",
+   "idioma": null,
+   "fecha_desde": null,
+   "fecha_hasta": null,
+   "tipo_documento": "reporte_campana"
+  }
+ },
+ {
+  "id": 6,
+  "tipo_consulta": "texto",
+  "texto_pregunta": "¿Qué recomiendan las guías sobre vacunar contra la influenza a personas con diabetes?",
+  "ground_truth": "Las personas con diabetes deben vacunarse contra la influenza cada año, aunque su enfermedad esté controlada, y al inicio de la campaña, porque tienen mayor riesgo de complicaciones como neumonía y descompensación de la glucosa (hasta tres veces más riesgo de hospitalización). La vacuna es inactivada, segura en este grupo y puede aplicarse el mismo día que otras vacunas; también se recomienda el refuerzo anual de COVID-19.",
+  "filtros": {
+   "virus": null,
+   "vacuna": null,
+   "idioma": null,
+   "fecha_desde": null,
+   "fecha_hasta": null,
+   "tipo_documento": null
+  }
+ },
+ {
+  "id": 7,
+  "tipo_consulta": "hibrida",
+  "texto_pregunta": "According to the 2025 English-language reports, how did measles evolve in Caldas?",
+  "ground_truth": "Between March and May 2025, 105 measles cases were reported in Manizales (70) and Villamaría (35). Weekly cases peaked in the week of April 7, 2025 with 22 new cases. Transmission was mainly airborne, and the response included MMR vaccination of susceptible contacts within 72 hours (450 doses administered).",
+  "filtros": {
+   "virus": "Sarampion",
+   "vacuna": null,
+   "idioma": "en",
+   "fecha_desde": "2025-01-01",
+   "fecha_hasta": "2025-12-31",
+   "tipo_documento": null
+  }
+ },
+ {
+  "id": 8,
+  "tipo_consulta": "texto",
+  "texto_pregunta": "¿Por qué vías se transmite el chikungunya y qué medidas de control se aplicaron en Supía?",
+  "ground_truth": "El chikungunya se transmite principalmente por la picadura del mosquito Aedes (vía vectorial) y también puede transmitirse de madre a hijo. En el brote de Supía de 2025 se hicieron jornadas de eliminación de criaderos casa a casa y fumigación focal en los barrios con más casos, y se reforzó el seguimiento de los pacientes con dolor articular persistente.",
+  "filtros": {
+   "virus": null,
+   "vacuna": null,
+   "idioma": null,
+   "fecha_desde": null,
+   "fecha_hasta": null,
+   "tipo_documento": null
+  }
+ },
+ {
+  "id": 9,
+  "tipo_consulta": "texto",
+  "texto_pregunta": "¿Cuáles son las contraindicaciones de la vacuna contra la fiebre amarilla?",
+  "ground_truth": "La vacuna contra la fiebre amarilla está contraindicada en menores de 6 meses, en personas con inmunosupresión (VIH avanzado, cáncer en tratamiento, corticoides en dosis altas), en personas con alergia grave al huevo y en quienes tienen antecedentes de enfermedad del timo. En embarazadas, lactantes y mayores de 60 años solo se aplica si el riesgo es alto y tras valoración médica.",
+  "filtros": {
+   "virus": null,
+   "vacuna": null,
+   "idioma": null,
+   "fecha_desde": null,
+   "fecha_hasta": null,
+   "tipo_documento": null
+  }
+ },
+ {
+  "id": 10,
+  "tipo_consulta": "texto",
+  "texto_pregunta": "¿Cuál es el esquema de la vacuna contra el dengue TAK-003 y a quién se prioriza?",
+  "ground_truth": "La vacuna TAK-003 se aplica en dos dosis separadas por tres meses (meses 0 y 3) por vía subcutánea. El lineamiento departamental prioriza a las personas de 6 a 45 años que residen en La Dorada, Chinchiná y Palestina. Está contraindicada en embarazo, lactancia e inmunosupresión.",
+  "filtros": {
+   "virus": null,
+   "vacuna": null,
+   "idioma": null,
+   "fecha_desde": null,
+   "fecha_hasta": null,
+   "tipo_documento": null
+  }
+ },
+ {
+  "id": 11,
+  "tipo_consulta": "hibrida",
+  "texto_pregunta": "¿Cuál fue el origen del brote de hepatitis A en Riosucio y cuántos casos hubo?",
+  "ground_truth": "El brote de hepatitis A en Riosucio en 2025 tuvo 60 casos, con pico en la semana del 15 de septiembre de 2025. Se asoció al consumo de agua de un tanque de almacenamiento comunitario sin cloración en el sector rural (transmisión fecal-oral). Se clausuró el tanque, se entregaron filtros y pastillas de cloro y se vacunó a los contactos.",
+  "filtros": {
+   "virus": "Hepatitis A",
+   "vacuna": null,
+   "idioma": null,
+   "fecha_desde": null,
+   "fecha_hasta": null,
+   "tipo_documento": "informe_brote"
+  }
+ },
+ {
+  "id": 12,
+  "tipo_consulta": "texto",
+  "texto_pregunta": "¿A qué temperatura se deben conservar las vacunas?",
+  "ground_truth": "La mayoría de las vacunas del programa se conservan entre +2 y +8 °C; las vacunas inactivadas nunca deben congelarse. Las vacunas ARNm se almacenan congeladas y, después de descongeladas, entre +2 y +8 °C por el tiempo autorizado. La temperatura se registra dos veces al día y, si sale del rango, las vacunas quedan en cuarentena.",
+  "filtros": {
+   "virus": null,
+   "vacuna": null,
+   "idioma": null,
+   "fecha_desde": null,
+   "fecha_hasta": null,
+   "tipo_documento": null
+  }
+ },
+ {
+  "id": 13,
+  "tipo_consulta": "texto",
+  "texto_pregunta": "¿Qué es un ESAVI grave y qué se debe hacer ante uno?",
+  "ground_truth": "Un ESAVI grave es un evento después de la vacunación que requiere hospitalización, pone en riesgo la vida, causa discapacidad o la muerte, como una anafilaxia. Se debe estabilizar y remitir al paciente, notificar al sistema de vigilancia dentro de las 24 horas, registrar la vacuna, el lote, la fecha y el centro, conservar el frasco y dejar el lote en observación hasta terminar la investigación.",
+  "filtros": {
+   "virus": null,
+   "vacuna": null,
+   "idioma": null,
+   "fecha_desde": null,
+   "fecha_hasta": null,
+   "tipo_documento": null
+  }
+ },
+ {
+  "id": 14,
+  "tipo_consulta": "imagen",
+  "texto_pregunta": "Muéstrame una gráfica de las dosis de la vacuna contra el dengue aplicadas por municipio",
+  "ground_truth": "La gráfica de barras agrupadas muestra las primeras y segundas dosis de la vacuna TAK-003 aplicadas en 2026 por municipio: La Dorada 66 primeras y 34 segundas; Palestina 33 primeras y 20 segundas; Chinchiná 33 primeras y 21 segundas.",
+  "filtros": {
+   "virus": null,
+   "vacuna": null,
+   "idioma": null,
+   "fecha_desde": null,
+   "fecha_hasta": null,
+   "tipo_documento": null
+  }
+ },
+ {
+  "id": 15,
+  "tipo_consulta": "imagen",
+  "texto_pregunta": "Muéstrame la infografía del esquema de vacunación de la triple viral",
+  "ground_truth": "La infografía de la guía de vacunación triple viral (SRP) muestra una línea de tiempo con dos pasos: dosis 1 a los 12 meses y dosis 2 (refuerzo) a los 18 meses.",
+  "filtros": {
+   "virus": null,
+   "vacuna": null,
+   "idioma": null,
+   "fecha_desde": null,
+   "fecha_hasta": null,
+   "tipo_documento": null
+  }
+ },
+ {
+  "id": 16,
+  "tipo_consulta": "hibrida",
+  "texto_pregunta": "¿Cómo se comparó la temporada de influenza de 2026 con la de 2025 en el centro de Caldas?",
+  "ground_truth": "En la temporada de influenza de 2025 (abril a junio) se reportaron 220 casos en Manizales, Villamaría, Neira y Chinchiná, y en 2026 se reportaron 180, es decir, menos casos que en 2025. En ambos años se vacunó prioritariamente a mayores de 60 años, gestantes y personas con enfermedades crónicas (450 dosis en 2025 y 420 en 2026).",
+  "filtros": {
+   "virus": "Influenza A",
+   "vacuna": null,
+   "idioma": null,
+   "fecha_desde": "2025-01-01",
+   "fecha_hasta": null,
+   "tipo_documento": null
+  }
+ },
+ {
+  "id": 17,
+  "tipo_consulta": "texto",
+  "texto_pregunta": "¿Cuáles fueron los síntomas más frecuentes en el brote de sarampión de Manizales?",
+  "ground_truth": "En el brote de sarampión de Manizales de 2025 los síntomas más frecuentes fueron fiebre (86 %), erupción cutanea (83 %), tos (79 %), rinorrea (59 %), conjuntivitis (56 %). Hubo 70 casos y la transmisión fue principalmente aérea.",
+  "filtros": {
+   "virus": null,
+   "vacuna": null,
+   "idioma": null,
+   "fecha_desde": null,
+   "fecha_hasta": null,
+   "tipo_documento": null
+  }
+ },
+ {
+  "id": 18,
+  "tipo_consulta": "hibrida",
+  "texto_pregunta": "¿Qué pasó con el brote de varicela en Anserma en 2026 y qué medidas se tomaron?",
+  "ground_truth": "El brote de varicela en Anserma en 2026 comenzó en una institución educativa y tuvo 40 casos, con pico en la semana del 24 de agosto de 2026. Se aislaron los casos hasta que todas las lesiones estuvieran en costra, se revisó el carné de vacunación de los estudiantes y se vacunó a los contactos sin dos dosis dentro de los cinco días posteriores a la exposición.",
+  "filtros": {
+   "virus": "Varicela",
+   "vacuna": null,
+   "idioma": null,
+   "fecha_desde": "2026-01-01",
+   "fecha_hasta": null,
+   "tipo_documento": null
+  }
+ },
+ {
+  "id": 19,
+  "tipo_consulta": "hibrida",
+  "texto_pregunta": "¿Cuántas dosis de influenza se aplicaron en la campaña de 2026 y a qué grupos se priorizó?",
+  "ground_truth": "En la campaña de influenza estacional de 2026 (marzo a mayo) se aplicaron 420 dosis. El 90 % (379) se aplicó a grupos priorizados: mayores de 60 años, gestantes y personas con enfermedades crónicas como diabetes, hipertensión, asma, EPOC u obesidad; 57 personas vacunadas tenían diabetes.",
+  "filtros": {
+   "virus": null,
+   "vacuna": "Influenza estacional",
+   "idioma": null,
+   "fecha_desde": "2026-01-01",
+   "fecha_hasta": null,
+   "tipo_documento": "reporte_campana"
+  }
+ },
+ {
+  "id": 20,
+  "tipo_consulta": "hibrida",
+  "texto_pregunta": "What yellow fever vaccination response took place in the Magdalena Medio in 2025?",
+  "ground_truth": "In 2025, 6 yellow fever cases were reported in La Dorada and Victoria, and health authorities administered 103 doses of yellow fever vaccine in those municipalities. A single dose provides lifelong protection; it is contraindicated in infants under 6 months and immunosuppressed people.",
+  "filtros": {
+   "virus": "Fiebre amarilla",
+   "vacuna": null,
+   "idioma": "en",
+   "fecha_desde": null,
+   "fecha_hasta": null,
+   "tipo_documento": null
+  }
+ }
+]

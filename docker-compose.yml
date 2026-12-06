@@ -11,5 +11,21 @@ services:
     volumes:
       - ./schema.sql:/docker-entrypoint-initdb.d/01_schema.sql
       - pgdata:/var/lib/postgresql
+
+  # Contenedor de Python para los scripts de entrega2/
+  # Uso: docker compose run --rm app python 01_cargar_datos.py
+  app:
+    build: ./entrega2
+    container_name: epidemiologia_app
+    depends_on:
+      - db
+    environment:
+      DATABASE_URL: postgresql://admin:admin123@db:5432/epidemiologia
+    volumes:
+      - ./entrega2:/app
+      - modelos:/root/.cache/huggingface
+    working_dir: /app
+
 volumes:
   pgdata:
+  modelos:

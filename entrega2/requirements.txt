@@ -1,0 +1,10 @@
+psycopg[binary]>=3.2
+pgvector>=0.3
+numpy
+pillow
+matplotlib
+python-dotenv
+sentence-transformers>=3.0
+langchain-groq>=0.3
+langchain-huggingface>=0.1
+ragas==0.4.4
