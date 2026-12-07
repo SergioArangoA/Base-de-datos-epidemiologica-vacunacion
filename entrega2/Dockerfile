@@ -7,4 +7,7 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir torch --index-url https://download.pytorch.org/whl/cpu \
  && pip install --no-cache-dir -r requirements.txt
 
+# Jupyter para el notebook experimento_rag.ipynb (capa aparte: no obliga a reinstalar lo anterior)
+RUN pip install --no-cache-dir jupyterlab
+
 CMD ["python", "--version"]

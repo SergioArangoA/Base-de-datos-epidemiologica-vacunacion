@@ -4,13 +4,13 @@
 -- score = 1 - distancia coseno (operador <=> de pgvector).
 -- ============================================================
 
--- 1) SQL clasica: imagenes etiquetadas como 'erupcion cutanea'
+-- 1) SQL clasica: imagenes etiquetadas como 'mapa de casos'
 SELECT i.id_imagen, i.ruta_archivo, d.titulo
 FROM imagen i
 JOIN imagen_etiqueta ie ON ie.id_imagen = i.id_imagen
 JOIN etiqueta e         ON e.id_etiqueta = ie.id_etiqueta
 JOIN documento d        ON d.id_documento = i.id_documento
-WHERE e.nombre = 'erupcion cutanea';
+WHERE e.nombre = 'mapa de casos';
 
 -- 2) SQL clasica: personas vacunadas por vacuna y region en 2026
 SELECT v.nombre AS vacuna, r.nombre_region, COUNT(DISTINCT da.id_persona) AS personas
@@ -42,12 +42,12 @@ WHERE ec.nombre = 'semantic'
 ORDER BY et.vector_embedding <=> qe.vector_embedding
 LIMIT 5;
 
--- 5) Vectorial texto->imagen (espacio CLIP)
+-- 5) Vectorial texto->imagen (espacio CLIP): pregunta 3, curva epidemica del brote de dengue en La Dorada
 SELECT i.id_imagen, i.ruta_archivo,
        1 - (ei.vector_embedding <=> qc.vector_embedding) AS score
 FROM embeddings_imagen ei
 JOIN imagen i ON i.id_imagen = ei.id_imagen
-CROSS JOIN (SELECT vector_embedding FROM query_embeddings_clip WHERE id_pregunta = 2) qc
+CROSS JOIN (SELECT vector_embedding FROM query_embeddings_clip WHERE id_pregunta = 3) qc
 ORDER BY ei.vector_embedding <=> qc.vector_embedding
 LIMIT 5;
 
@@ -70,7 +70,7 @@ ORDER BY et.vector_embedding <=> qe.vector_embedding
 LIMIT 5;
 
 -- 7) HIBRIDA: imagenes de documentos sobre vacunas contra el sarampion,
---    publicados en 2026, ordenadas por similitud texto->imagen
+--    publicados en 2026, ordenadas por similitud con la pregunta 15 (infografia de la triple viral)
 SELECT DISTINCT ON (i.id_imagen) i.id_imagen, i.ruta_archivo, d.titulo,
        1 - (ei.vector_embedding <=> qc.vector_embedding) AS score
 FROM embeddings_imagen ei
@@ -79,7 +79,7 @@ JOIN documento d         ON d.id_documento = i.id_documento
 JOIN documento_vacuna dva ON dva.id_documento = d.id_documento
 JOIN vacuna_virus vv     ON vv.id_vacuna = dva.id_vacuna
 JOIN virus vi            ON vi.id_virus = vv.id_virus
-CROSS JOIN (SELECT vector_embedding FROM query_embeddings_clip WHERE id_pregunta = 2) qc
+CROSS JOIN (SELECT vector_embedding FROM query_embeddings_clip WHERE id_pregunta = 15) qc
 WHERE vi.nombre_virus = 'Sarampion'
   AND EXTRACT(YEAR FROM d.fecha_publicacion) = 2026
 ORDER BY i.id_imagen, score DESC;

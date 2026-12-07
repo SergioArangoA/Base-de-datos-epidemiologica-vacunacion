@@ -16,8 +16,11 @@ MODELO_CLIP_TEXTO = os.getenv("MODELO_CLIP_TEXTO", "sentence-transformers/clip-V
 
 # LLM (Groq)
 GROQ_API_KEY = os.getenv("GROQ_API_KEY", "")
-MODELO_LLM = os.getenv("MODELO_LLM", "llama-3.1-8b-instant")
-MODELO_EVAL = os.getenv("MODELO_EVAL", "llama-3.1-8b-instant")
+MODELO_LLM = os.getenv("MODELO_LLM", "openai/gpt-oss-20b")
+MODELO_EVAL = os.getenv("MODELO_EVAL", "openai/gpt-oss-120b")
+MODELO_VISION = os.getenv("MODELO_VISION", "qwen/qwen3.8-27b")   # responde las preguntas de imagen (recibe las imagenes)
+MAX_IMAGENES_VISION = int(os.getenv("MAX_IMAGENES_VISION", "2"))   # imagenes que se envian al modelo con vision
+PAUSA_VISION = float(os.getenv("PAUSA_VISION", "65"))              # segundos entre llamadas con imagenes (limite por minuto)
 PAUSA_LLM = float(os.getenv("PAUSA_LLM", "2"))          # segundos entre llamadas (plan gratuito)
 
 # Experimento

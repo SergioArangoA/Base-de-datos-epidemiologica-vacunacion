@@ -90,4 +90,18 @@ def llm(modelo: str):
     from langchain_groq import ChatGroq
     if not config.GROQ_API_KEY:
         raise SystemExit("Falta GROQ_API_KEY en el archivo .env (creala gratis en https://console.groq.com/keys).")
-    return ChatGroq(model=modelo, temperature=0, api_key=config.GROQ_API_KEY, max_retries=6)
+    extra = {}
+    if "gpt-oss" in modelo:   # modelo de razonamiento: razonamiento corto y separado de la respuesta
+        extra = {"reasoning_effort": "low", "reasoning_format": "hidden"}
+    return ChatGroq(model=modelo, temperature=0, api_key=config.GROQ_API_KEY, max_retries=6,
+                    max_tokens=2048, **extra)
+
+
+@lru_cache(maxsize=1)
+def llm_vision():
+    """LLM con vision de Groq: recibe texto e imagenes (hasta 3 por solicitud)."""
+    from langchain_groq import ChatGroq
+    if not config.GROQ_API_KEY:
+        raise SystemExit("Falta GROQ_API_KEY en el archivo .env (creala gratis en https://console.groq.com/keys).")
+    return ChatGroq(model=config.MODELO_VISION, temperature=0, api_key=config.GROQ_API_KEY, max_retries=6,
+                    max_tokens=2048, reasoning_format="hidden")

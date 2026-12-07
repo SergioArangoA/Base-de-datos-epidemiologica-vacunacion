@@ -1,0 +1,10 @@
+id_pregunta,estrategia,modelo_llm,respuesta,faithfulness,answer_relevancy,context_recall,modelo_eval
+3,fixed-size,openai/gpt-oss-20b,No dispongo de la curva epidémica solicitada en el contexto proporcionado.,0.0,0.0,1.0,openai/gpt-oss-120b
+3,sentence-aware,openai/gpt-oss-20b,"La curva epidémica del brote de dengue en La Dorada, según el informe de 2026, muestra la evolución semanal de casos nuevos desde el 2 de febrero hasta el 26 de abril. El pico se registró en la semana del 9 de marzo con 43 casos nuevos, y el total acumulado alcanzó 260 casos. [Informe de brote de Dengue en La Dorada, 2026]",1.0,0.87289536,1.0,openai/gpt-oss-120b
+3,semantic,openai/gpt-oss-20b,No dispongo de la curva epidémica solicitada.,0.0,0.86115056,1.0,openai/gpt-oss-120b
+14,fixed-size,openai/gpt-oss-20b,No dispongo de la información necesaria para generar la gráfica solicitada.,0.0,0.0,1.0,openai/gpt-oss-120b
+14,sentence-aware,openai/gpt-oss-20b,No dispongo de la información necesaria para generar la gráfica solicitada.,0.0,0.0,1.0,openai/gpt-oss-120b
+14,semantic,openai/gpt-oss-20b,No dispongo de la información necesaria para generar la gráfica solicitada.,0.0,0.0,1.0,openai/gpt-oss-120b
+15,fixed-size,openai/gpt-oss-20b,No dispongo de la infografía solicitada; el contexto no incluye esa imagen.,0.0,0.8395962,1.0,openai/gpt-oss-120b
+15,sentence-aware,openai/gpt-oss-20b,No dispongo de la infografía solicitada; el contexto no incluye esa imagen.,0.5,0.8395962,1.0,openai/gpt-oss-120b
+15,semantic,openai/gpt-oss-20b,No dispongo de la infografía solicitada; el contexto no incluye esa imagen.,1.0,0.8395962,1.0,openai/gpt-oss-120b

@@ -72,6 +72,27 @@ def main():
     ax.set_ylim(0, 1.05); ax.set_ylabel("Promedio (0 a 1)"); ax.set_title("Métricas RAGAS por estrategia de chunking")
     ax.legend(); ax.grid(axis="y", alpha=.3); fig.tight_layout(); fig.savefig(R / "grafica_metricas.png", dpi=120)
 
+    # comparacion de las preguntas de imagen: generador solo texto (v1) vs generador con vision (v2)
+    v1 = R / "imagen_v1_solo_texto.csv"
+    if v1.exists():
+        import statistics
+        with open(v1, encoding="utf-8") as f:
+            antes = list(csv.DictReader(f))
+        cur.execute("""SELECT ec.nombre, e.faithfulness, e.answer_relevancy, e.context_recall
+                       FROM evaluacion e JOIN consulta c USING (id_consulta) JOIN pregunta p USING (id_pregunta)
+                       JOIN estrategia_chunking ec USING (id_estrategia) WHERE p.tipo_consulta = 'imagen'""")
+        despues = cur.fetchall()
+        prom = lambda xs: round(statistics.mean(xs), 3) if xs else None
+        md3 = ["| Version | n | faithfulness | answer_relevancy | context_recall |", "|---|---|---|---|---|"]
+        for nombre, filas_v, idx in [("v1: generador solo texto", antes, None), ("v2: generador con vision", despues, 1)]:
+            if idx is None:
+                vals = [[float(r[m]) for r in filas_v if r[m] not in ("", None)] for m in ("faithfulness", "answer_relevancy", "context_recall")]
+            else:
+                vals = [[float(r[i]) for r in filas_v if r[i] is not None] for i in (1, 2, 3)]
+            md3.append(f"| {nombre} | {len(filas_v)} | " + " | ".join(str(prom(v)) for v in vals) + " |")
+        (R / "comparacion_imagen_v1_v2.md").write_text("\n".join(md3) + "\n", encoding="utf-8")
+        print("\nPreguntas de imagen, antes y despues de usar el modelo con vision:\n" + "\n".join(md3))
+
     mejor = max(filas, key=lambda r: (float(r[2]) + float(r[6] or 0)))
     print(f"\nEstrategia con mayor faithfulness + context_recall promedio: {mejor[0]}")
     print(f"Archivos generados en {R}")
