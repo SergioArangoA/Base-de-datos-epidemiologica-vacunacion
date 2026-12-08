@@ -63,6 +63,20 @@ Los pasos 5 y 6 son **reanudables**: si se cortan por el límite de la API de Gr
 
 **Versión 1 vs versión 2 de las preguntas de imagen.** En la primera corrida, las preguntas de imagen las respondía el modelo de solo texto con la descripción de las imágenes, y contestaba que no tenía la gráfica. `05_rag.py --rehacer-imagen` respalda esas respuestas y métricas en `resultados/imagen_v1_solo_texto.csv`, las borra y las vuelve a generar con el modelo con visión; luego `06` las evalúa y `07` genera `resultados/comparacion_imagen_v1_v2.md`.
 
+## Restaurar la base desde el respaldo (sin gastar tokens de Groq)
+
+`datos/epidemiologia.dump` es una copia completa de la base después del experimento: datos del dominio, chunks y vectores, imágenes con sus vectores CLIP, las 60 respuestas del RAG con sus rankings y las 60 evaluaciones de RAGAS. Al restaurarla no hace falta correr los pasos 1 a 7 (desde la raíz del repositorio):
+
+```
+docker compose up -d
+docker compose build app
+docker compose cp entrega2/datos/epidemiologia.dump db:/tmp/epidemiologia.dump
+docker compose exec db pg_restore -U admin -d epidemiologia --clean --if-exists /tmp/epidemiologia.dump
+docker compose exec db psql -U admin -d epidemiologia -c "SELECT count(*) FROM evaluacion;"
+```
+
+El último comando debe dar 60. Los avisos «does not exist, skipping» del `pg_restore` son normales. Después se abre el notebook como se explica abajo; no llama a Groq salvo que se active `generar=True` o `GENERAR_CON_LLM = True`.
+
 ## Notebook (Jupyter)
 
 `experimento_rag.ipynb` presenta el experimento completo celda por celda: tablas cargadas, chunking, búsquedas de texto, imagen e híbridas, comparación HNSW / exacta / IVFFlat, una pregunta del RAG paso a paso y el análisis de las métricas de RAGAS. Lee los resultados guardados en la base, así que no gasta cupo de Groq.
