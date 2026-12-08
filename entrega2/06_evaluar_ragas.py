@@ -7,6 +7,10 @@ El LLM evaluador es de Groq (MODELO_EVAL) y los embeddings son los mismos e5 del
 Es reanudable y trabaja por lotes, para no pasarse de los limites del plan gratuito de Groq:
 cada lote se guarda apenas termina. Si se corta por limite diario, se vuelve a correr al dia siguiente.
 Uso: python 06_evaluar_ragas.py [--extra] [--lote 5]
+     python 06_evaluar_ragas.py --solo-extra [--lote 5]
+  --solo-extra  calcula SOLO context_precision y answer_correctness para las consultas que ya tienen las
+                metricas principales y les faltan estas dos, y actualiza esas filas de evaluacion.
+                Tambien es reanudable: si se acaba el cupo de Groq, se vuelve a correr y sigue con las que falten.
 """
 import math
 import sys
@@ -17,12 +21,12 @@ import config
 warnings.filterwarnings("ignore", category=DeprecationWarning)
 
 
-def evaluar_lote(muestras, extra):
+def evaluar_lote(muestras, extra, solo_extra=False):
     if config.SIMULADO:
         import random
         r = random.Random(len(muestras[0]["response"]))
         return [dict(faithfulness=r.uniform(.5, 1), answer_relevancy=r.uniform(.5, 1), context_recall=r.uniform(.3, 1),
-                     context_precision=r.uniform(.3, 1) if extra else None, answer_correctness=r.uniform(.3, 1) if extra else None) for _ in muestras]
+                     context_precision=r.uniform(.3, 1) if (extra or solo_extra) else None, answer_correctness=r.uniform(.3, 1) if (extra or solo_extra) else None) for _ in muestras]
 
     from langchain_huggingface import HuggingFaceEmbeddings
     from ragas import EvaluationDataset, evaluate
@@ -34,7 +38,10 @@ def evaluar_lote(muestras, extra):
 
     import modelos
     answer_relevancy.strictness = 1          # 1 pregunta generada por respuesta: ahorra llamadas en el plan gratuito
-    metricas = [faithfulness, answer_relevancy, context_recall] + ([context_precision, answer_correctness] if extra else [])
+    if solo_extra:
+        metricas = [context_precision, answer_correctness]
+    else:
+        metricas = [faithfulness, answer_relevancy, context_recall] + ([context_precision, answer_correctness] if extra else [])
     llm = LangchainLLMWrapper(modelos.llm(config.MODELO_EVAL))
     emb = LangchainEmbeddingsWrapper(HuggingFaceEmbeddings(model_name=config.MODELO_TEXTO, encode_kwargs={"normalize_embeddings": True}))
     ds = EvaluationDataset(samples=[SingleTurnSample(**m) for m in muestras])
@@ -50,16 +57,23 @@ def evaluar_lote(muestras, extra):
 
 def main():
     extra = "--extra" in sys.argv
+    solo_extra = "--solo-extra" in sys.argv
     tam = int(sys.argv[sys.argv.index("--lote") + 1]) if "--lote" in sys.argv else 5
     conn = config.conectar()
     cur = conn.cursor()
-    cur.execute("""SELECT c.id_consulta, p.texto_pregunta, c.respuesta_generada, p.ground_truth
-                   FROM consulta c JOIN pregunta p USING (id_pregunta)
-                   WHERE c.respuesta_generada IS NOT NULL
-                     AND NOT EXISTS (SELECT 1 FROM evaluacion e WHERE e.id_consulta = c.id_consulta)
-                   ORDER BY c.id_consulta""")
+    if solo_extra:
+        cur.execute("""SELECT c.id_consulta, p.texto_pregunta, c.respuesta_generada, p.ground_truth
+                       FROM consulta c JOIN pregunta p USING (id_pregunta) JOIN evaluacion e USING (id_consulta)
+                       WHERE e.context_precision IS NULL OR e.answer_correctness IS NULL
+                       ORDER BY c.id_consulta""")
+    else:
+        cur.execute("""SELECT c.id_consulta, p.texto_pregunta, c.respuesta_generada, p.ground_truth
+                       FROM consulta c JOIN pregunta p USING (id_pregunta)
+                       WHERE c.respuesta_generada IS NOT NULL
+                         AND NOT EXISTS (SELECT 1 FROM evaluacion e WHERE e.id_consulta = c.id_consulta)
+                       ORDER BY c.id_consulta""")
     pendientes = cur.fetchall()
-    print(f"{len(pendientes)} consultas por evaluar.")
+    print(f"{len(pendientes)} consultas por evaluar" + (" (solo context_precision y answer_correctness)." if solo_extra else "."))
     modelo_eval = "simulado" if config.SIMULADO else config.MODELO_EVAL
 
     for i in range(0, len(pendientes), tam):
@@ -73,10 +87,21 @@ def main():
                            WHERE r.id_consulta = %s ORDER BY (r.id_chunk IS NULL), r.posicion""", (cid,))
             muestras.append(dict(user_input=preg, response=resp, retrieved_contexts=[x[0] for x in cur.fetchall()], reference=gt))
         try:
-            resultados = evaluar_lote(muestras, extra)
+            resultados = evaluar_lote(muestras, extra, solo_extra)
         except Exception as e:
             raise SystemExit(f"Error en la evaluacion ({e}). Lo evaluado quedo guardado; vuelve a correr el script para continuar.")
         guardadas = 0
+        if solo_extra:
+            for (cid, *_), m in zip(lote, resultados):
+                if m["context_precision"] is None and m["answer_correctness"] is None:
+                    continue                  # fallo del LLM evaluador: se reintenta en la proxima corrida
+                cur.execute("""UPDATE evaluacion SET context_precision = COALESCE(%s, context_precision),
+                                                     answer_correctness = COALESCE(%s, answer_correctness)
+                               WHERE id_consulta = %s""", (m["context_precision"], m["answer_correctness"], cid))
+                guardadas += 1
+            conn.commit()
+            print(f"Lote {i // tam + 1}: {guardadas}/{len(lote)} evaluaciones actualizadas.")
+            continue
         for (cid, *_), m in zip(lote, resultados):
             if m["faithfulness"] is None or m["answer_relevancy"] is None:
                 continue                      # fallo del LLM evaluador: se reintenta en la proxima corrida

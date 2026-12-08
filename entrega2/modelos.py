@@ -94,7 +94,7 @@ def llm(modelo: str):
     if "gpt-oss" in modelo:   # modelo de razonamiento: razonamiento corto y separado de la respuesta
         extra = {"reasoning_effort": "low", "reasoning_format": "hidden"}
     return ChatGroq(model=modelo, temperature=0, api_key=config.GROQ_API_KEY, max_retries=6,
-                    max_tokens=2048, **extra)
+                    max_tokens=4096, **extra)
 
 
 @lru_cache(maxsize=1)

@@ -59,6 +59,8 @@ Los modelos de Hugging Face quedan guardados en el volumen `modelos` de Docker, 
 
 Los pasos 5 y 6 son **reanudables**: si se cortan por el límite de la API de Groq, se vuelven a correr y siguen donde iban. Si Groq responde con error 429, sube `PAUSA_LLM` en el `.env`; si se agota el límite diario, continúa al día siguiente o con la key de otro integrante. Si quieren empezar de cero: `docker compose run --rm app python 01_cargar_datos.py --reiniciar`.
 
+**Métricas extra.** `context_precision` y `answer_correctness` se calculan aparte con `docker compose run --rm app python 06_evaluar_ragas.py --solo-extra`, que completa solo esas dos columnas de `evaluacion` en las filas que ya tienen las principales. Consumen mucho cupo (context_precision hace una llamada por cada fragmento recuperado), así que puede tomar más de un día con el plan gratuito: si se agota, se vuelve a correr y sigue con las que falten. Luego se corre `07_analisis.py` y el notebook (sección 8.2).
+
 **Versión 1 vs versión 2 de las preguntas de imagen.** En la primera corrida, las preguntas de imagen las respondía el modelo de solo texto con la descripción de las imágenes, y contestaba que no tenía la gráfica. `05_rag.py --rehacer-imagen` respalda esas respuestas y métricas en `resultados/imagen_v1_solo_texto.csv`, las borra y las vuelve a generar con el modelo con visión; luego `06` las evalúa y `07` genera `resultados/comparacion_imagen_v1_v2.md`.
 
 ## Notebook (Jupyter)
